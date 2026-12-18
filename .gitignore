@@ -1,0 +1,23 @@
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Exclude Phase 2
+phase2/
+
+# Backup files
+*_backup.*
